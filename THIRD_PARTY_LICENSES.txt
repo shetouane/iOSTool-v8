@@ -1,0 +1,224 @@
+================================================================================
+THIRD-PARTY SOFTWARE LICENSES AND NOTICES
+================================================================================
+
+This software (iSkorpion) incorporates or links against open source third-party 
+libraries, frameworks, and components. The copyright notices and license agreements 
+for each component are detailed below.
+
+GENERAL CATCH-ALL & UNLISTED THIRD-PARTY ATTRIBUTION:
+------------------------------------------------------
+Any third-party software, library, module, asset, header, icon, or dependency used, 
+referenced, linked, or incorporated within this software that may not be explicitly 
+enumerated herein remains the intellectual property and copyright of its respective 
+authors and copyright holders, and is used strictly in accordance with its applicable 
+licensing terms. Any unintentional omission of specific attribution is inadvertent. 
+If any copyright holder identifies an uncredited component, please contact M.I Chetouane 
+(@Shetouane) at <F17mous@gmail.com> for prompt attribution updates.
+
+Table of Contents:
+  1. Qt Toolkit (LGPL v3 / GPL v3)
+  2. libimobiledevice (LGPL v2.1 / GPL v2)
+  3. libimobiledevice-glue (LGPL v2.1)
+  4. libplist (LGPL v2.1 / GPL v2)
+  5. libusbmuxd (LGPL v2.1 / GPL v2)
+  6. libirecovery (LGPL v2.1)
+  7. idevicerestore (LGPL v3.0 / GPL v3.0)
+  8. ideviceactivation (LGPL v2.1 / GPL v3.0)
+  9. libtatsu (LGPL v2.1)
+ 10. Gaster (Apache License 2.0)
+ 11. ipatool-go (MIT License)
+ 12. ZUpdater (MIT License)
+ 13. OpenSSL / libcrypto / libssl (Apache 2.0 / OpenSSL License)
+ 14. libssh (LGPL v2.1)
+ 15. libusb (LGPL v2.1)
+ 16. libcurl (Curl MIT-style License)
+ 17. libzip (BSD 3-Clause)
+ 18. libarchive (BSD 2-Clause)
+ 19. libheif (LGPL v3.0+)
+ 20. libqrencode (LGPL v2.1+)
+ 21. libxml2 (MIT License)
+ 22. pugixml (MIT License)
+ 23. SQLite3 (Public Domain / SQLite Blessing)
+ 24. zlib (zlib License)
+ 25. lzfse (BSD 3-Clause)
+ 26. macos-unifiedlogs (MIT / Apache 2.0)
+
+================================================================================
+1. Qt Toolkit (LGPL v3 / GPL v3)
+Copyright (C) The Qt Company Ltd. and other contributors.
+Licensed under GNU Lesser General Public License version 3 (LGPLv3)
+and GNU General Public License version 3 (GPLv3).
+Full terms available in LICENSE.LGPLv3.txt and LICENSE.GPLv3.txt.
+================================================================================
+
+================================================================================
+2. libimobiledevice (LGPL v2.1 / GPL v2)
+Copyright (c) 2008-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2014-2015 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2009-2010 Christophe Fergeau, All Rights Reserved.
+Copyright (c) 2008-2009 Jonathan Beck, All Rights Reserved.
+Copyright (c) 2008 Matt Colyer, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1) / GPLv2.
+================================================================================
+
+================================================================================
+3. libimobiledevice-glue (LGPL v2.1)
+Copyright (c) 2020-2023 Nikias Bassen, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+4. libplist (LGPL v2.1 / GPL v2)
+Copyright (c) 2008-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2009-2014 Martin Szulecki, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1) / GPLv2.
+================================================================================
+
+================================================================================
+5. libusbmuxd (LGPL v2.1 / GPL v2)
+Copyright (c) 2013-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2014 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2009-2010 Paul Sladen, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1) / GPLv2.
+================================================================================
+
+================================================================================
+6. libirecovery (LGPL v2.1)
+Copyright (c) 2010-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2010-2015 Martin Szulecki, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+7. idevicerestore (LGPL v3.0 / GPL v3.0)
+Copyright (c) 2010-2023 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2010-2023 Nikias Bassen, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 3.0 (LGPLv3.0).
+================================================================================
+
+================================================================================
+8. ideviceactivation (LGPL v2.1 / GPL v3.0)
+Copyright (c) 2013-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2014-2015 Martin Szulecki, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1) / GPLv3.
+================================================================================
+
+================================================================================
+9. libtatsu (LGPL v2.1)
+Copyright (c) 2020-2023 Nikias Bassen, All Rights Reserved.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+10. Gaster (Apache License 2.0)
+Copyright (c) 0x776bed624f / checkm8 authors.
+Licensed under the Apache License, Version 2.0.
+================================================================================
+
+================================================================================
+11. ipatool-go (MIT License)
+Copyright (c) 2021 Majd Alfhaily
+Licensed under the MIT License:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+================================================================================
+
+================================================================================
+12. ZUpdater (MIT License)
+Copyright (c) 2025 Uncore
+Copyright (c) 2014-2019 Alex Spataru
+Licensed under the MIT License.
+================================================================================
+
+================================================================================
+13. OpenSSL / libcrypto / libssl (OpenSSL / SSLeay License)
+Copyright (c) 1998-2023 The OpenSSL Project. All rights reserved.
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com). All rights reserved.
+Licensed under OpenSSL License and SSLeay License.
+================================================================================
+
+================================================================================
+14. libssh (LGPL v2.1)
+Copyright (c) 2003-2023 Aris Adamantiadis, Andreas Schneider and libssh contributors.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+15. libusb (LGPL v2.1)
+Copyright (c) 2001 Johannes Erdfelt, Daniel Drake, Nathan Hjelm, Chris Dickens et al.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+16. libcurl (Curl MIT-style License)
+Copyright (c) 1996 - 2024, Daniel Stenberg, <daniel@haxx.se>, and many contributors.
+Permission to use, copy, modify, and distribute this software for any purpose
+with or without fee is hereby granted.
+================================================================================
+
+================================================================================
+17. libzip (BSD 3-Clause)
+Copyright (C) 1999-2023 Dieter Baron and Thomas Klausner
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that conditions in LICENSE.libzip.txt are met.
+================================================================================
+
+================================================================================
+18. libarchive (BSD 2-Clause)
+Copyright (c) 2003-2018 Tim Kientzle. All rights reserved.
+Licensed under BSD 2-Clause License.
+================================================================================
+
+================================================================================
+19. libheif (LGPL v3.0+)
+Copyright (c) 2017-2023 Dirk Farin, struktur AG.
+Licensed under GNU Lesser General Public License version 3.0 (LGPLv3).
+================================================================================
+
+================================================================================
+20. libqrencode (LGPL v2.1+)
+Copyright (C) 2006-2019 Kentaro Fukuchi <kentaro@fukuchi.org>.
+Licensed under GNU Lesser General Public License version 2.1 (LGPLv2.1).
+================================================================================
+
+================================================================================
+21. libxml2 (MIT License)
+Copyright (C) 1998-2012 Daniel Veillard. All Rights Reserved.
+Licensed under MIT License.
+================================================================================
+
+================================================================================
+22. pugixml (MIT License)
+Copyright (c) 2006-2023 Arseny Kapoulkine.
+Licensed under MIT License.
+================================================================================
+
+================================================================================
+23. SQLite3 (Public Domain / SQLite Blessing)
+SQLite is in the Public Domain.
+Blessing: May you do good and not evil. May you find forgiveness for yourself and forgive others. May you share freely, never taking more than you give.
+================================================================================
+
+================================================================================
+24. zlib (zlib License)
+Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler.
+Licensed under zlib License.
+================================================================================
+
+================================================================================
+25. lzfse (BSD 3-Clause)
+Copyright (c) 2015-2016, Apple Inc. All rights reserved.
+Licensed under BSD 3-Clause License.
+================================================================================
+
+================================================================================
+26. macos-unifiedlogs (Rust crate) (MIT / Apache 2.0)
+Licensed under either Apache License 2.0 or MIT License at your option.
+================================================================================

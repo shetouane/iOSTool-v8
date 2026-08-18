@@ -3,9 +3,12 @@
 This project makes use of several third-party open source libraries and components.
 Below is an index of third-party software used, their respective authors, license types, and references to their full license files in this directory.
 
+> **Catch-All & Unlisted Third-Party Notice:**  
+> All third-party libraries, modules, components, icons, and assets remain the property of their respective copyright holders under their original license terms. In the event any component was inadvertently omitted from this list, full credit and copyright ownership are recognized. For any updates or corrections, contact M.I Chetouane (@Shetouane) at <F17mous@gmail.com>.
+
 | Component / Library | License | Copyright / Author | License File |
 |---|---|---|---|
-| **iSkorpion (Application & Core)** | **Proprietary & Closed Source (All Rights Reserved)** | **M.I Chetouane (<F17mous@gmail.com>)** | [LICENSE.iSkorpion-Proprietary.txt](LICENSE.iSkorpion-Proprietary.txt) |
+| **iSkorpion (Application & Core)** | **Proprietary & Closed Source (All Rights Reserved)** | **M.I Chetouane (@Shetouane) (<F17mous@gmail.com>)** | [LICENSE.txt](LICENSE.txt) |
 | **Qt Toolkit (Qt 5 / Qt 6)** | LGPL v3 / GPL v3 / Commercial | The Qt Company Ltd. | [LICENSE.LGPLv3.txt](LICENSE.LGPLv3.txt) / [LICENSE.GPLv3.txt](LICENSE.GPLv3.txt) |
 | **libimobiledevice** | LGPL v2.1+ / GPL v2+ | Nikias Bassen, Martin Szulecki, Christophe Fergeau et al. | [LICENSE.libimobiledevice.txt](LICENSE.libimobiledevice.txt) |
 | **libimobiledevice-glue** | LGPL v2.1+ | Nikias Bassen et al. | [LICENSE.libimobiledevice-glue.txt](LICENSE.libimobiledevice-glue.txt) |
