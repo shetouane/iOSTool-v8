@@ -1,0 +1,9 @@
+libusb - A cross-platform user library to access USB devices
+
+Copyright (c) 2001 Johannes Erdfelt <johannes@erdfelt.com>
+Copyright (c) 2007-2008 Daniel Drake <dsd@gentoo.org>
+Copyright (c) 2012 Peter Stuge <peter@stuge.se>
+Copyright (c) 2014-2023 Nathan Hjelm <hjelmn@cs.unm.edu>, Chris Dickens <christopher.a.dickens@gmail.com>, Tormod Volden <lists.tormod@gmail.com>
+
+libusb is licensed under the GNU Lesser General Public License (LGPL) v2.1 or later.
+See LICENSE.LGPLv2.1.txt for full terms.

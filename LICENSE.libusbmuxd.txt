@@ -1,0 +1,12 @@
+libusbmuxd is a client library to multiplex connections from and to iOS devices through usbmuxd.
+
+Copyright (c) 2013-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2014 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2009-2010 Paul Sladen, All Rights Reserved.
+Copyright (c) 2009 Hector Martin "marcan", All Rights Reserved.
+
+The libusbmuxd library is licensed under the GNU Lesser General Public License v2.1 (or later).
+See LICENSE.LGPLv2.1.txt for full terms.
+
+Tools and utilities (such as inetcat, iproxy) are licensed under the GNU General Public License v2.0 (or later).
+See LICENSE.GPLv2.txt for full terms.

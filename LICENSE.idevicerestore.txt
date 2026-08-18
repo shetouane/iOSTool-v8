@@ -1,0 +1,9 @@
+idevicerestore is a tool to restore firmware files to iOS devices.
+
+Copyright (c) 2010-2023 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2010-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2010 Chronic-Dev Team, All Rights Reserved.
+Copyright (c) 2010 Joshua Hill, All Rights Reserved.
+
+idevicerestore is licensed under the GNU Lesser General Public License v3.0 (or at your option any later version).
+See LICENSE.LGPLv3.txt and LICENSE.GPLv3.txt for full terms.

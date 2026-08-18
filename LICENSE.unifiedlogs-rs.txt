@@ -1,0 +1,8 @@
+macos-unifiedlogs
+
+Licensed under either of
+
+ * Apache License, Version 2.0 (see LICENSE.gaster.txt or http://www.apache.org/licenses/LICENSE-2.0)
+ * MIT license (see LICENSE.ipatool-go.txt or http://opensource.org/licenses/MIT)
+
+at your option.

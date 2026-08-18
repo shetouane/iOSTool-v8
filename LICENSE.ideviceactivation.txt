@@ -1,0 +1,10 @@
+ideviceactivation is a library and tool to handle activation and deactivation of iOS devices.
+
+Copyright (c) 2013-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2014-2015 Martin Szulecki, All Rights Reserved.
+
+The library (libideviceactivation) is licensed under the GNU Lesser General Public License v2.1 (or later).
+See LICENSE.LGPLv2.1.txt for full terms.
+
+The tool (ideviceactivation) is licensed under the GNU General Public License v3.0 (or later).
+See LICENSE.GPLv3.txt for full terms.

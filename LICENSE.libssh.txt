@@ -1,0 +1,6 @@
+libssh - The SSH Library
+
+Copyright (c) 2003-2023 Aris Adamantiadis, Andreas Schneider and libssh contributors
+
+The libssh library is licensed under the GNU Lesser General Public License (LGPL) v2.1.
+See LICENSE.LGPLv2.1.txt for full terms.

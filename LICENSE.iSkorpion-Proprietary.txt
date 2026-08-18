@@ -1,0 +1,63 @@
+PROPRIETARY & CONFIDENTIAL SOFTWARE LICENSE AGREEMENT
+======================================================
+Software: iSkorpion (and all associated modules, tools, and binaries)
+Author / Copyright Holder: M.I Chetouane <F17mous@gmail.com>
+Copyright (c) 2024-2026 M.I Chetouane. All Rights Reserved.
+
+NOTICE TO ALL USERS:
+--------------------
+This software and its source code, architecture, algorithms, user interface, security 
+mechanisms, and documentation are PROPRIETARY and CONFIDENTIAL intellectual property 
+of M.I Chetouane.
+
+BY DOWNLOADING, INSTALLING, COPYING, ACCESSING, OR USING THIS SOFTWARE, YOU AGREE 
+TO BE LEGALLY BOUND BY THE FOLLOWING TERMS AND CONDITIONS:
+
+1. CLOSED SOURCE & PROPRIETARY GRANT:
+-------------------------------------
+The software is licensed, NOT sold. The copyright owner grants you a personal, revocable, 
+non-exclusive, non-transferable, and limited license to execute the binary version of 
+this software solely for its intended purpose. No source code or rights thereto are 
+provided or licensed.
+
+2. STRICT RESTRICTIONS ON USE, MODIFICATION, AND DISTRIBUTION:
+--------------------------------------------------------------
+You may NOT under any circumstances, directly or indirectly:
+  a. Decompile, disassemble, reverse engineer, unpack, decrypt, hook, or trace the software 
+     or any part thereof, or attempt to derive the source code or proprietary protocols.
+  b. Modify, adapt, patch, translate, alter, tamper with, or create derivative works 
+     based upon this software or any component thereof.
+  c. Resell, rent, lease, sub-license, redistribute, publish, commercialize, charge fees for, 
+     or otherwise monetize the software, either standalone or bundled with third-party software.
+  d. Remove, bypass, disable, tamper with, or circumvent any copyright notices, digital signatures, 
+     obfuscation layers, anti-tamper mechanisms, integrity checks, or licensing restrictions.
+  e. Host, mirror, republish, or re-upload the binary distributions on unauthorized third-party 
+     domains or channels without explicit written permission from the copyright owner.
+
+3. INTELLECTUAL PROPERTY OWNERSHIP:
+-----------------------------------
+All title, ownership rights, patents, copyrights, trade secrets, and intellectual property 
+rights in and to this software shall remain exclusively with the copyright holder.
+
+4. THIRD-PARTY NOTICES:
+-----------------------
+Third-party libraries incorporated or linked by this software remain the property of their 
+respective copyright owners and are utilized under their respective open-source licenses as 
+detailed in the accompanying LICENSES/ directory. This proprietary license does not restrict 
+your rights under applicable third-party open source licenses with respect to those specific 
+third-party libraries.
+
+5. TERMINATION & LEGAL ENFORCEMENT:
+-----------------------------------
+Any unauthorized use, reverse engineering, cracking, modification, redistribution, or resale 
+constitutes a direct infringement of international copyright treaties and intellectual property 
+laws. Any breach immediately terminates this license, and the author (M.I Chetouane, Contact: F17mous@gmail.com) 
+reserves all rights to seek civil remedies, damages, injunctive relief, and criminal prosecution 
+to the fullest extent of the law.
+
+6. DISCLAIMER OF WARRANTY:
+--------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR 
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE 
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.

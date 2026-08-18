@@ -1,0 +1,8 @@
+libirecovery is a library for communicating with iBoot/iBSS via USB on Apple devices.
+
+Copyright (c) 2010-2023 Nikias Bassen, All Rights Reserved.
+Copyright (c) 2010-2015 Martin Szulecki, All Rights Reserved.
+Copyright (c) 2010 Chronic-Dev Team, All Rights Reserved.
+
+The libirecovery library is licensed under the GNU Lesser General Public License v2.1 (or later).
+See LICENSE.LGPLv2.1.txt for full terms.
